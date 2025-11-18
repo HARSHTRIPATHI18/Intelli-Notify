@@ -1,0 +1,29 @@
+intelli-notify/
+│
+├── producer-service/
+│   ├── app/
+│   │   ├── main.py
+│   │   ├── routes.py
+│   │   ├── schemas.py
+│   │   ├── kafka_producer.py
+│   │   └── utils.py
+│   ├── requirements.txt
+│   └── Dockerfile
+│
+├── consumer-service/
+│   ├── app/
+│   │   ├── main.py
+│   │   ├── worker.py
+│   │   ├── kafka_consumer.py
+│   │   ├── notifier.py
+│   │   └── retry_handler.py
+│   ├── requirements.txt
+│   └── Dockerfile
+│
+├── infra/
+│   ├── docker-compose.yml
+│   ├── terraform/ (optional)
+│   └── kafka-config/
+│
+├── README.md
+└── architecture.png
